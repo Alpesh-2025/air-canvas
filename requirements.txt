@@ -1,0 +1,9 @@
+# Tested on Python 3.10.9 (Windows 11).
+# Do NOT also install opencv-python: mediapipe uses opencv-contrib-python,
+# and having both installed breaks the cv2 module.
+mediapipe==1.5.0
+opencv-contrib-python==5.1.0.95
+numpy==2.2.6
+scikit-learn==1.7.2
+joblib==1.6.0
+pytest==9.2.0
